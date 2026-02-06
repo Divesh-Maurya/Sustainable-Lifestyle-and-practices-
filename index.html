@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transform your life with sustainable practices. Learn eco-friendly habits, reduce carbon footprint, and join the green revolution.">
+    <title>EcoLife - Sustainable Lifestyle Practices | Transform Your Future</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-leaf"></i> EcoLife
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#tips" class="nav-link">Tips</a></li>
+                <li><a href="#carbon-calc" class="nav-link">Calculator</a></li>
+                <li><a href="#resources" class="nav-link">Resources</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><button id="theme-toggle" class="theme-toggle" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title text-3d">Transform Your Life. Save the Planet.</h1>
+            <p class="hero-subtitle">Join millions adopting sustainable lifestyle practices for a better future</p>
+            <div class="hero-buttons">
+                <a href="#tips" class="btn btn-primary">Start Your Journey</a>
+                <a href="#carbon-calc" class="btn btn-secondary">Calculate Impact</a>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <div class="floating-leaf leaf1"><i class="fas fa-leaf"></i></div>
+            <div class="floating-leaf leaf2"><i class="fas fa-droplet"></i></div>
+            <div class="floating-leaf leaf3"><i class="fas fa-wind"></i></div>
+            <div class="globe-3d" id="globe3D"></div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-card">
+                <h3>7.9B+</h3>
+                <p>Global Population</p>
+            </div>
+            <div class="stat-card">
+                <h3>1.1°C</h3>
+                <p>Temperature Rise</p>
+            </div>
+            <div class="stat-card">
+                <h3>51%</h3>
+                <p>Reduce Carbon Footprint</p>
+            </div>
+            <div class="stat-card">
+                <h3>73%</h3>
+                <p>Support Green Living</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Section -->
+    <section id="tips" class="tips-section">
+        <div class="container">
+            <h2 class="section-title">Sustainable Lifestyle Tips</h2>
+            <p class="section-subtitle">Small changes lead to big impact</p>
+
+            <div class="tips-grid">
+                <div class="tip-card" data-category="energy">
+                    <div class="tip-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Energy Conservation</h3>
+                    <p>Switch to LED bulbs, use smart thermostats, and unplug devices to reduce energy consumption by up to 40%.</p>
+                    <div class="impact-badge">Save 200kg CO₂/year</div>
+                </div>
+
+                <div class="tip-card" data-category="water">
+                    <div class="tip-icon">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <h3>Water Conservation</h3>
+                    <p>Install low-flow showerheads, fix leaks promptly, and collect rainwater for gardening purposes.</p>
+                    <div class="impact-badge">Save 45,000L/year</div>
+                </div>
+
+                <div class="tip-card" data-category="food">
+                    <div class="tip-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>Sustainable Eating</h3>
+                    <p>Reduce meat consumption, buy local produce, and compost food waste to minimize your carbon footprint.</p>
+                    <div class="impact-badge">Save 150kg CO₂/year</div>
+                </div>
+
+                <div class="tip-card" data-category="transport">
+                    <div class="tip-icon">
+                        <i class="fas fa-bicycle"></i>
+                    </div>
+                    <h3>Green Transportation</h3>
+                    <p>Bike, use public transit, carpool, or go electric. Even one day per week makes a significant difference.</p>
+                    <div class="impact-badge">Save 300kg CO₂/year</div>
+                </div>
+
+                <div class="tip-card" data-category="waste">
+                    <div class="tip-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <h3>Zero Waste Lifestyle</h3>
+                    <p>Reduce, reuse, recycle. Use eco-friendly products, avoid single-use plastics, and embrace the circular economy.</p>
+                    <div class="impact-badge">Save 180kg CO₂/year</div>
+                </div>
+
+                <div class="tip-card" data-category="community">
+                    <div class="tip-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Community Action</h3>
+                    <p>Join local environmental groups, volunteer for cleanups, and inspire others to adopt sustainable habits.</p>
+                    <div class="impact-badge">Multiply Impact</div>
+                </div>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="energy">Energy</button>
+                <button class="filter-btn" data-filter="water">Water</button>
+                <button class="filter-btn" data-filter="food">Food</button>
+                <button class="filter-btn" data-filter="transport">Transport</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carbon Footprint Calculator -->
+    <section id="carbon-calc" class="calculator-section">
+        <div class="container">
+            <h2 class="section-title">Carbon Footprint Calculator</h2>
+            <p class="section-subtitle">Discover your environmental impact</p>
+
+            <div class="calculator-wrapper">
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label for="electricity">Monthly Electricity (kWh)</label>
+                        <input type="number" id="electricity" placeholder="Enter kWh" min="0" value="300">
+                        <span class="info-icon" title="Average household uses 300-500 kWh/month">ℹ</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="gas">Monthly Gas Usage (therms)</label>
+                        <input type="number" id="gas" placeholder="Enter therms" min="0" value="30">
+                        <span class="info-icon" title="Average household uses 25-50 therms/month">ℹ</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="distance">Monthly Drive Distance (miles)</label>
+                        <input type="number" id="distance" placeholder="Enter miles" min="0" value="500">
+                        <span class="info-icon" title="Average commute is 500-1000 miles/month">ℹ</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="flights">Annual Flights (hours)</label>
+                        <input type="number" id="flights" placeholder="Enter hours" min="0" value="2">
+                        <span class="info-icon" title="Each flight hour ≈ 0.25 tons CO₂">ℹ</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="diet">Diet Type</label>
+                        <select id="diet">
+                            <option value="vegan">Vegan (lowest impact)</option>
+                            <option value="vegetarian">Vegetarian</option>
+                            <option value="pescatarian">Pescatarian</option>
+                            <option value="regular" selected>Regular Omnivore</option>
+                            <option value="heavy">Heavy Meat Consumer</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-primary" onclick="calculateFootprint()">Calculate My Carbon Footprint</button>
+                </div>
+
+                <div class="calculator-result" id="result" style="display: none;">
+                    <h3>Your Annual Carbon Footprint</h3>
+                    <div class="result-display">
+                        <div class="result-number" id="totalCO2">0</div>
+                        <div class="result-label">Metric Tons CO₂/Year</div>
+                    </div>
+
+                    <div class="breakdown">
+                        <h4>Breakdown by Category:</h4>
+                        <div class="breakdown-item">
+                            <span>Electricity</span>
+                            <span id="elecCO2">0</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Natural Gas</span>
+                            <span id="gasCO2">0</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Transportation</span>
+                            <span id="transCO2">0</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Flights</span>
+                            <span id="flightCO2">0</span>
+                        </div>
+                        <div class="breakdown-item">
+                            <span>Diet</span>
+                            <span id="dietCO2">0</span>
+                        </div>
+                    </div>
+
+                    <div class="comparison">
+                        <p id="comparisonText"></p>
+                    </div>
+
+                    <div class="recommendations">
+                        <h4>Reduction Tips:</h4>
+                        <ul id="recommendationsList"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <h2 class="section-title">Sustainable Resources</h2>
+            <p class="section-subtitle">Learn more about green living</p>
+
+            <div class="resources-grid">
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Educational Guides</h3>
+                    <p>Comprehensive guides on sustainable living practices, eco-friendly alternatives, and lifestyle changes.</p>
+                    <a href="#" class="resource-link">Explore Guides <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Organizations</h3>
+                    <p>Connect with leading environmental organizations and NGOs working towards a sustainable future.</p>
+                    <a href="#" class="resource-link">Discover Organizations <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Eco Products</h3>
+                    <p>Find verified eco-friendly products and sustainable brands that align with your values.</p>
+                    <a href="#" class="resource-link">Shop Sustainably <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Video Tutorials</h3>
+                    <p>Watch inspiring videos and documentaries about sustainable lifestyles and environmental action.</p>
+                    <a href="#" class="resource-link">Watch Videos <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-calendar"></i>
+                    </div>
+                    <h3>Events</h3>
+                    <p>Join local and global events focused on sustainability, from workshops to community cleanups.</p>
+                    <a href="#" class="resource-link">Browse Events <i class="fas fa-arrow-right"></i></a>
+                </div>
+
+                <div class="resource-card">
+                    <div class="resource-icon">
+                        <i class="fas fa-podcast"></i>
+                    </div>
+                    <h3>Podcasts</h3>
+                    <p>Listen to expert discussions on sustainable practices, environmental challenges, and solutions.</p>
+                    <a href="#" class="resource-link">Listen Now <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Tracker Section -->
+    <section class="impact-section">
+        <div class="container">
+            <h2 class="section-title">Your Impact Matters</h2>
+            <div class="impact-tracker">
+                <div class="impact-item">
+                    <div class="impact-circle">
+                        <span class="impact-number" data-target="1250000">0</span>
+                        <span class="impact-unit">kg CO₂ Saved</span>
+                    </div>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-circle">
+                        <span class="impact-number" data-target="450000">0</span>
+                        <span class="impact-unit">Trees Planted</span>
+                    </div>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-circle">
+                        <span class="impact-number" data-target="890000">0</span>
+                        <span class="impact-unit">Lives Changed</span>
+                    </div>
+                </div>
+                <div class="impact-item">
+                    <div class="impact-circle">
+                        <span class="impact-number" data-target="156">0</span>
+                        <span class="impact-unit">Countries</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Make a Difference?</h2>
+            <p>Join our community of eco-conscious individuals transforming the world one sustainable choice at a time.</p>
+            <div class="cta-buttons">
+                <input type="email" id="email-signup" placeholder="Enter your email" class="email-input">
+                <button class="btn btn-primary" onclick="subscribeNewsletter()">Subscribe Now</button>
+            </div>
+            <p class="cta-note" id="signup-message"></p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">We'd love to hear from you</p>
+
+            <div class="contact-wrapper">
+                <div class="contact-form">
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Green Street, Earth City, EC 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@ecolife.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <h3>EcoLife</h3>
+                <p>Making sustainable living accessible to everyone. Together, we can create a better planet for future generations.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#tips">Tips</a></li>
+                    <li><a href="#carbon-calc">Calculator</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EcoLife. All rights reserved. <span class="leaf-symbol">🌱</span> Made with love for our planet.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
